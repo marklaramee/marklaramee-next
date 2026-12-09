@@ -34,8 +34,8 @@ const MusicButtons = ({links}: ButtonProps) => {
                 </a>   
             }  
             {links.bandcamp &&
-                <a href={links.bandcamp} className={styles.musicButton} target='_blank'> 
-                    <span className={styles.bandcamp}>  
+                <a href={links.bandcamp} className={classnames(styles.musicButton, styles.bandCampLink)} target='_blank'> 
+                    <span className={styles.buttonImage}>  
                         <img src='/music/bc-logotype-light-32.png' alt='bandcamp'/>
                     </span> 
                     <span className={styles.buttonTitle}> Bandcamp </span> 
@@ -164,7 +164,7 @@ const MusicButtons = ({links}: ButtonProps) => {
                 </a> 
             }
             {links.youtubeMusic && 
-                <a href={links.youtubeMusic}  className={classnames(styles.musicButton, styles.lottaText)} target='_blank'> 
+                <a href={links.youtubeMusic}  className={classnames(styles.musicButton, styles.youTubeMusicLink)} target='_blank'> 
                     <span className={styles.buttonImage}>  
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52" pointerEvents="bounding-box">
                             <title>you tube</title>

@@ -30,9 +30,6 @@
   padding: 0 0 0 6px;
   width: 160px;
 }
-.musicButton.lottaText {
-  gap: 2px;
-}
 .musicButton .buttonImage {
   display: block;
   height: 32px;
@@ -74,8 +71,16 @@
   width: auto;
 }
 
-.bandcamp {
-  padding-top: 4px;
+.bandCampLink {
+  gap: 22px;
+}
+.bandCampLink .buttonImage img {
+  display: inline-block;
+  height: auto;
+  margin: 0 0 0 0;
+  max-height: none;
+  max-width: none;
+  width: 47px;
 }
 
 .beatportLink {
@@ -132,6 +137,12 @@
 .spotifyLink {
   gap: 8px;
 }
+.spotifyLink .buttonImage svg {
+  display: inline-block;
+  height: 27px;
+  margin: 3px 0 0 1px;
+  width: auto;
+}
 
 .tiktokLink {
   gap: 8px;
@@ -157,6 +168,22 @@
 
 .youTubeLink {
   gap: 8px;
+}
+.youTubeLink .buttonImage svg {
+  display: inline-block;
+  height: 27px;
+  margin: 3px 0 0 1px;
+  width: auto;
+}
+
+.youTubeMusicLink {
+  gap: 2px;
+}
+.youTubeMusicLink .buttonImage svg {
+  display: inline-block;
+  height: 27px;
+  margin: 3px 0 0 1px;
+  width: auto;
 }
 
 @media only screen and (max-width: 767px) {
