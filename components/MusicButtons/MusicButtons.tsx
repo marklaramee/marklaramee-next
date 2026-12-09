@@ -15,15 +15,15 @@ const MusicButtons = ({links}: ButtonProps) => {
     return (
         <div className={styles.buttonsContainer}>  
             {links.apple &&
-                <a href={links.apple} className={styles.musicButton} target='_blank'> 
+                <a href={links.apple} className={classnames(styles.musicButton, styles.appleLink)} target='_blank'> 
                     <span className={styles.buttonImage}>  
-                        <img src='/images/spacer.gif' alt='apple'/>
+                        <img src='/music/Apple_logo_white.svg.webp' alt='apple'/>
                     </span> 
                     <span className={styles.buttonTitle}> Apple Music </span> 
                 </a>      
             }
             {links.amazon && 
-                <a href={links.amazon} className={styles.musicButton} target='_blank'> 
+                <a href={links.amazon} className={classnames(styles.musicButton, styles.amazonLink)} target='_blank'> 
                     <span className={styles.buttonImage}>  
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26.617 26.617" pointerEvents="bounding-box">
                             <title>amazon</title>
@@ -42,7 +42,7 @@ const MusicButtons = ({links}: ButtonProps) => {
                 </a>      
             }
             {links.beatport &&
-                <a href={links.beatport} className={styles.musicButton} target='_blank'> 
+                <a href={links.beatport} className={classnames(styles.musicButton, styles.beatportLink)} target='_blank'> 
                     <span className={styles.buttonImage}>  
                         <title>beatport</title>
                         <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg"  x="0px" y="0px" viewBox="0 0 1036 1200">
@@ -57,7 +57,7 @@ const MusicButtons = ({links}: ButtonProps) => {
             }
             {links.deezer &&   
                 <a href={links.deezer} className={styles.musicButton} target='_blank'> 
-                    <span className={styles.buttonImage}>  
+                    <span className={classnames(styles.buttonImage, styles.deezerLogo)}>  
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 97.848 97.848"  pointerEvents="bounding-box">
                             <title>deezer</title>
                             <path d="M0 70.818h17.838v5.406H0zM0 63.791h17.838v5.408H0zM0 56.764h17.838v5.408H0zM0 49.736h17.838v5.405H0zM0 42.709h17.838v5.404H0zM20.001 70.818h17.84v5.406h-17.84zM20.001 63.791h17.84v5.408h-17.84zM20.001 56.764h17.84v5.408h-17.84zM40.004 70.818h17.84v5.406h-17.84zM40.004 63.791h17.84v5.408h-17.84zM40.004 56.764h17.84v5.408h-17.84zM40.004 49.736h17.84v5.405h-17.84zM40.004 42.709h17.84v5.404h-17.84zM40.004 35.68h17.84v5.406h-17.84zM40.004 28.653h17.84v5.407h-17.84zM60.005 70.818h17.841v5.406H60.005zM60.005 63.791h17.841v5.408H60.005zM60.005 56.764h17.841v5.408H60.005zM60.005 49.736h17.841v5.405H60.005zM60.005 42.709h17.841v5.404H60.005zM80.008 70.818h17.84v5.406h-17.84zM80.008 63.791h17.84v5.408h-17.84zM80.008 56.762h17.84v5.406h-17.84zM80.008 49.736h17.84v5.406h-17.84zM80.008 42.707h17.84v5.407h-17.84zM80.008 35.681h17.84v5.404h-17.84zM80.008 28.652h17.84v5.404h-17.84zM80.008 21.623h17.84v5.406h-17.84z"></path>
@@ -67,15 +67,15 @@ const MusicButtons = ({links}: ButtonProps) => {
                 </a>  
             } 
             {links.facebook &&
-                <a href={links.facebook} className={styles.musicButton} target='_blank'> 
+                <a href={links.facebook} className={classnames(styles.musicButton, styles.fbLink)} target='_blank'> 
                     <span className={styles.buttonImage}>  
-                        <img src='/images/icons/facebook-1.png' alt='facebook' className={styles.fbLogo} /> 
+                        <img src='/images/icons/facebook-1.png' alt='facebook' /> 
                     </span> 
                     <span className={styles.buttonTitle}> Facebook </span> 
                 </a>   
             } 
             {links.insta &&
-                <a href={links.insta} className={styles.musicButton} target='_blank'> 
+                <a href={links.insta} className={classnames(styles.musicButton, styles.instaLink)} target='_blank'> 
                     <span className={styles.buttonImage}>  
                         <img src='/images/icons/insta-1.jpg' alt='instagram' /> 
                     </span> 
@@ -96,9 +96,9 @@ const MusicButtons = ({links}: ButtonProps) => {
                 </a>      
             }
             {links.pandora && 
-                <a href={links.pandora}  className={styles.musicButton} target='_blank'> 
+                <a href={links.pandora}  className={classnames(styles.musicButton, styles.pandoraLogo)} target='_blank'> 
                     <span className={styles.buttonImage}>  
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 350" className={styles.pandora}>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 350">
                         <title>pandora</title>
                             <path d="M8.229 245.472V.229h116.444c2.538.218 5.078.417 7.614.656 11.519 1.083 22.696 3.611 33.395 8.07 12.847 5.354 23.982 13.074 32.699 24.043 10.201 12.838 15.236 27.691 16.88 43.825 1.107 10.866.756 21.694-1.152 32.456-2.185 12.32-6.396 23.873-13.231 34.404-10.335 15.924-24.744 26.797-42.195 33.839-15.846 6.393-32.439 9.063-49.418 9.59-7.465.231-14.94.133-22.411.184-.444.003-.889 0-1.459 0v1.607c0 14.981.007 29.963-.003 44.943-.004 6.927-4.721 11.624-11.632 11.625l-65.531.001z"></path><path fillRule="evenodd" clipRule="evenodd" d="M237.229 18.759h-2.307V4.217a26.68 26.68 0 0 0-.265-.08c-.136.266-.291.524-.405.799-1.793 4.321-3.573 8.646-5.383 12.96-.143.341-.476.602-.721.901-.245-.299-.58-.56-.724-.901-1.937-4.627-3.847-9.267-5.954-13.889v14.744h-2.331c-.027-.269-.068-.487-.068-.704-.004-5.715-.004-11.43 0-17.144 0-.225.055-.45.085-.674h3.66c.044.182.066.373.135.545 1.611 4.019 3.226 8.037 4.846 12.052.09.223.231.424.412.748L233.568.23h3.66l.001 18.529z"></path><path fillRule="evenodd" clipRule="evenodd" d="m233.568.229-5.359 13.344c-.181-.323-.322-.525-.412-.748-1.62-4.015-3.234-8.033-4.846-12.052-.068-.172-.091-.363-.135-.545l10.752.001zM215.953.229v2.204h-5.196v16.301h-2.364V2.465h-5.251V.229h12.811z"></path>
                         </svg>  
@@ -108,7 +108,7 @@ const MusicButtons = ({links}: ButtonProps) => {
             } 
             {links.soundcloud &&   
                 <a href={links.soundcloud} className={styles.musicButton} target='_blank'> 
-                    <span className={styles.buttonImage}>  
+                    <span className={classnames(styles.buttonImage, styles.soundcloudLogo)}>  
                         <svg height="800px" width="800px" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" 
 	 viewBox="0 0 291.319 291.319">
                             <title>soundcloud</title>
@@ -127,7 +127,7 @@ const MusicButtons = ({links}: ButtonProps) => {
                 </a>  
             } 
             {links.spotify &&
-                <a href={links.spotify} className={styles.musicButton} target='_blank'> 
+                <a href={links.spotify} className={classnames(styles.musicButton, styles.spotifyLink)} target='_blank'> 
                     <span className={styles.buttonImage}>  
                         <title>spotify</title>
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30"><path d="M13.894 1.056c-4.584.4-8.563 2.873-10.909 6.783-1.036 1.725-1.645 3.554-1.909 5.723-.076.62-.064 2.37.024 3.042.416 3.297 1.825 6.147 4.151 8.404a13.923 13.923 0 0 0 8.463 3.902c1.024.092 2.625.032 3.634-.14 5.82-1 10.416-5.595 11.417-11.414.172-1.008.232-2.61.14-3.634-.372-4.026-2.458-7.672-5.764-10.069-1.874-1.36-4.04-2.213-6.405-2.521-.717-.092-2.182-.132-2.842-.076zm1.16 7.444c3.395.268 6.193.976 8.587 2.169 1.185.592 1.385.764 1.525 1.32.152.589-.136 1.185-.7 1.461-.193.096-.273.112-.565.112h-.34l-.56-.304c-2.21-1.196-4.7-1.873-7.986-2.165-.777-.068-3.363-.068-4.124 0-1.325.12-2.485.316-3.518.592-.837.228-1.25.172-1.65-.228A1.287 1.287 0 0 1 5.677 9.7c.252-.284.468-.376 1.349-.6 1.385-.352 2.898-.56 4.767-.656.496-.024 2.706.012 3.263.056zm-.664 4.802c2.97.252 5.82 1.1 8.05 2.405.484.28.677.48.765.789.16.544-.16 1.156-.693 1.332a1.48 1.48 0 0 1-.404.028c-.248-.012-.312-.04-.889-.36-1.265-.704-2.474-1.168-4.03-1.549-2.92-.716-6.242-.724-8.9-.02-.82.22-.844.225-1.056.197a1.045 1.045 0 0 1-.809-.549c-.1-.18-.116-.256-.116-.512 0-.26.016-.328.124-.52.18-.316.368-.444.88-.593 1.218-.356 2.699-.6 4.164-.688.68-.04 2.202-.02 2.914.04zm.344 4.582c2.218.237 4.155.845 5.98 1.873.637.36.805.577.777 1.013-.02.336-.164.552-.472.708-.34.176-.516.144-1.149-.216-3.15-1.78-6.93-2.197-11.484-1.257-.465.097-.689.125-.801.105-.44-.085-.697-.393-.697-.845 0-.356.149-.608.44-.76.385-.196 2.763-.58 4.224-.68.716-.049 2.482-.017 3.182.06z"></path>
@@ -137,7 +137,7 @@ const MusicButtons = ({links}: ButtonProps) => {
                 </a>   
             }  
             {links.tiktok &&
-                <a href={links.tiktok} className={styles.musicButton} target='_blank'> 
+                <a href={links.tiktok} className={classnames(styles.musicButton, styles.tiktokLink)} target='_blank'> 
                     <span className={styles.buttonImage}>  
                         <img src='/images/icons/tiktok2.webp' alt='tiktok site logo' /> 
                     </span> 
@@ -145,15 +145,15 @@ const MusicButtons = ({links}: ButtonProps) => {
                 </a>   
             } 
             {links.traxSource &&
-                <a href={links.traxSource} className={styles.musicButton} target='_blank'> 
+                <a href={links.traxSource} className={classnames(styles.musicButton, styles.traxSourceLink)} target='_blank'> 
                     <span className={styles.buttonImage}>  
-                        <img src='/music/traxSource-logo-smaller.png' alt='traxSource site logo' className={styles.traxSourceIcon} /> 
+                        <img src='/music/traxSource-logo-smaller.png' alt='traxSource site logo' /> 
                     </span> 
                     <span className={styles.buttonTitle}> Traxsource </span> 
                 </a>   
             } 
             {links.youtube && 
-                <a href={links.youtube}  className={styles.musicButton} target='_blank'> 
+                <a href={links.youtube}  className={classnames(styles.musicButton, styles.youTubeLink)} target='_blank'> 
                     <span className={styles.buttonImage}>  
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52" pointerEvents="bounding-box">
                             <title>you tube</title>

@@ -50,35 +50,109 @@
     }
 }
 
+.appleLink {
+    gap: 0;
+
+    .buttonImage img {
+        display: inline-block;
+        height: 24px;
+        margin: 2px 0 0 2px;
+        width: auto;
+    }
+}
+
+.amazonLink {
+    gap: 8px;
+
+    .buttonImage svg {
+        display: inline-block;
+        height: 27px;
+        margin: 3px 0 0 0;
+        width: auto;
+    }
+}
+
 .bandcamp {
     padding-top: 4px;
 }
 
-.pandora {
-  display: inline-block;
-  margin: 6px 0  0 2px;
+.beatportLink {
+    gap: 2px;
 }
 
-.fbLogo {
+.deezerLogo {
     display: inline-block;
-    margin-top: -2px;
+    height: 22px;
+    margin: 0 0 0 4px;
+    width: auto;
 }
 
-.traxSourceIcon {
-    display: inline-block;
-    height: auto;
-    margin: 4px 0 0 4px;
-    width: 22px;
+.fbLink {
+    gap: 2px;
+
+    .buttonImage img {
+        display: inline-block;
+        margin-top: -2px;
+    }
 }
+
+.instaLink {
+    gap: 4px;
+}
+
+.pandoraLogo {
+    gap: 0;
+
+    .buttonImage svg {
+        display: inline-block;
+        height: 27px;
+        margin: 6px 0 0 3px;
+        width: auto;
+    }
+}
+
+.soundcloudLogo svg {
+    display: inline-block;
+    margin: 0 0 0 3px;
+    width: auto;
+}
+
+.spotifyLink {
+    gap: 8px;
+}
+
+.tiktokLink {
+    gap: 8px;
+
+    .buttonImage img {
+        display: inline-block;
+        height: 42px;
+        margin: -6px 0 0 -8px;
+        max-height: none;
+        max-width: none;
+        width: auto;
+    }
+}
+
+
+.traxSourceLink {
+    gap: 6px;
+
+    .buttonImage img {
+        display: inline-block;
+        height: auto;
+        margin: 4px 0 0 4px;
+        width: 22px;
+    }
+}
+
+.youTubeLink {
+    gap: 8px;
+}
+
 
 @media only screen and (max-width: 767px)  {
-
     .musicButton {
         margin-bottom: 14px;
-
-        // TODO: set this explicitly if parent font size did not fix it
-        // &.lottaText {
-        //     font-size: 14px;
-        // }
     }
 }
