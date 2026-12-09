@@ -3,7 +3,7 @@ import { MusicLinks } from '@/model/music';
 /* 
 checks if isArray and has at least one member
 */
-export const isValidArray = (obj: any): boolean => {
+export const isValidArray = (obj: any): obj is any[] => {
   if (!obj || !Array.isArray(obj) || obj.length < 1) {
     return false;
   }

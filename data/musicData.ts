@@ -214,11 +214,7 @@ const animalBuy: MusicLinks = {
     traxSource: 'https://www.traxsource.com/title/2656187/midnight-animal',
 }
 
-const animalSocials: MusicLinks = {
-    // facebook: 'https://www.facebook.com/reel/1982227682246304',
-    // insta: 'https://www.instagram.com/p/DEqAj6PyeRO/',
-    // tiktok: 'https://www.tiktok.com/@mark.laramee.musi/video/7458362145646923039',
-}
+const animalSocials: MusicLinks = {}
 
 const animalStream: MusicLinks = {
     deezer: 'https://www.deezer.com/us/album/850394982',
@@ -276,7 +272,7 @@ export const orbitData: MusicData = {
     label: phunkJunk,
 }
 
-// dezidoro
+// Dezidoro
 const deziStream: MusicLinks = {
     deezer: 'https://www.deezer.com/en/album/1002106751',
     pandora: 'https://www.pandora.com/artist/mark-laramee/dezidoro/ALVqZ3cKk2l42Pc',
@@ -320,7 +316,7 @@ const hwgSocials: MusicLinks = {
 
 const hwgStream: MusicLinks = {
     deezer: 'https://www.deezer.com/us/album/1039126452',
-    // pandora: '', // TBD restricted in EU
+    pandora: 'https://www.pandora.com/artist/mark-laramee/here-we-go/AL5kr2ffwzfrbkV', 
     soundcloud: 'https://soundcloud.com/lams/mark-laramee-here-we-go',
     spotify: 'https://open.spotify.com/album/7vTsnBFVGwWlJAi3XA2b6Z',
     tidal: 'https://tidal.com/album/546760031',
@@ -334,7 +330,6 @@ const hwgBuy: MusicLinks = {
     bandcamp: 'https://marklaramee.bandcamp.com/album/here-we-go',
     beatport: 'https://www.beatport.com/release/here-we-go/7448931',
     mirlo: 'https://mirlo.space/mark-laramee/release/here-we-go',
-    // traxSource: '',
 }
 
 export const hwgData: MusicData = {

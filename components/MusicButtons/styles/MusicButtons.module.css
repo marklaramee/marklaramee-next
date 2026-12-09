@@ -30,9 +30,6 @@
   padding: 0 0 0 6px;
   width: 160px;
 }
-.musicButton.lottaText {
-  gap: 2px;
-}
 .musicButton .buttonImage {
   display: block;
   height: 32px;
@@ -54,18 +51,139 @@
   display: block;
 }
 
-.bandcamp {
-  padding-top: 4px;
+.appleLink {
+  gap: 0;
 }
-
-.pandora {
+.appleLink .buttonImage img {
   display: inline-block;
-  margin: 6px 0 0 2px;
+  height: 24px;
+  margin: 2px 0 0 2px;
+  width: auto;
 }
 
-.fbLogo {
+.amazonLink {
+  gap: 8px;
+}
+.amazonLink .buttonImage svg {
+  display: inline-block;
+  height: 27px;
+  margin: 3px 0 0 0;
+  width: auto;
+}
+
+.bandCampLink {
+  gap: 22px;
+}
+.bandCampLink .buttonImage img {
+  display: inline-block;
+  height: auto;
+  margin: 0 0 0 0;
+  max-height: none;
+  max-width: none;
+  width: 47px;
+}
+
+.beatportLink {
+  gap: 2px;
+}
+
+.deezerLogo {
+  display: inline-block;
+  height: 22px;
+  margin: 0 0 0 4px;
+  width: auto;
+}
+
+.fbLink {
+  gap: 2px;
+}
+.fbLink .buttonImage img {
   display: inline-block;
   margin-top: -2px;
+}
+
+.instaLink {
+  gap: 4px;
+}
+
+.mirloLink {
+  gap: 28px;
+}
+.mirloLink .buttonImage svg {
+  display: inline-block;
+  height: auto;
+  margin: 8px 0 0 0;
+  max-height: none;
+  max-width: none;
+  width: 47px;
+}
+
+.pandoraLogo {
+  gap: 0;
+}
+.pandoraLogo .buttonImage svg {
+  display: inline-block;
+  height: 27px;
+  margin: 6px 0 0 3px;
+  width: auto;
+}
+
+.soundcloudLogo svg {
+  display: inline-block;
+  margin: 0 0 0 3px;
+  width: auto;
+}
+
+.spotifyLink {
+  gap: 8px;
+}
+.spotifyLink .buttonImage svg {
+  display: inline-block;
+  height: 27px;
+  margin: 3px 0 0 1px;
+  width: auto;
+}
+
+.tiktokLink {
+  gap: 8px;
+}
+.tiktokLink .buttonImage img {
+  display: inline-block;
+  height: 42px;
+  margin: -6px 0 0 -8px;
+  max-height: none;
+  max-width: none;
+  width: auto;
+}
+
+.traxSourceLink {
+  gap: 6px;
+}
+.traxSourceLink .buttonImage img {
+  display: inline-block;
+  height: auto;
+  margin: 4px 0 0 4px;
+  width: 22px;
+}
+
+.youTubeLink {
+  gap: 8px;
+}
+.youTubeLink .buttonImage svg {
+  display: inline-block;
+  height: 27px;
+  margin: 3px 0 0 1px;
+  width: auto;
+}
+
+.youTubeMusicLink {
+  gap: 2px;
+}
+.youTubeMusicLink .buttonImage svg {
+  display: inline-block;
+  height: 27px;
+  margin: 3px 0 0 1px;
+  width: auto;
 }
 
 @media only screen and (max-width: 767px) {

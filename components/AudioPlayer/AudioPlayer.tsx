@@ -14,7 +14,6 @@ export interface AudioProps {
 }
 
 const AudioPlayer = ({songData}: AudioProps) => {
-  // TODO: use dynamic prop value
   
   // hooks
   const [isPlaying, setIsPlaying] = useState(false);
