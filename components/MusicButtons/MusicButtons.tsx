@@ -147,7 +147,7 @@ const MusicButtons = ({links}: ButtonProps) => {
             {links.traxSource &&
                 <a href={links.traxSource} className={styles.musicButton} target='_blank'> 
                     <span className={styles.buttonImage}>  
-                        <img src='/images/icons/traxSource-logo.png' alt='traxSource site logo' /> 
+                        <img src='/music/traxSource-logo-smaller.png' alt='traxSource site logo' className={styles.traxSourceIcon} /> 
                     </span> 
                     <span className={styles.buttonTitle}> Traxsource </span> 
                 </a>   
