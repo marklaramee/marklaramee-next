@@ -51,7 +51,7 @@
     }
 
     .buttonContainer {
-        text-align: right;
+        text-align: center;
 
         button {
             background-color: $blue-deep;
@@ -61,4 +61,8 @@
             padding: 6px 10px;
         }
     }
+}
+
+.noForm {
+    display: none;
 }

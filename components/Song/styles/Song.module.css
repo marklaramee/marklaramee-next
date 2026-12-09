@@ -11,7 +11,6 @@
   font-weight: 700;
 }
 
-/* todo move type declarations to vars */
 .songOuter {
   align-items: flex-start;
   display: flex;
