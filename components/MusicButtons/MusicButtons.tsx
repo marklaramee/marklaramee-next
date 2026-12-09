@@ -83,7 +83,7 @@ const MusicButtons = ({links}: ButtonProps) => {
                 </a>   
             } 
             {links.mirlo &&
-                <a href={links.mirlo} className={styles.musicButton} target='_blank'> 
+                <a href={links.mirlo} className={classnames(styles.musicButton, styles.mirloLink)} target='_blank'> 
                     <span className={styles.buttonImage}>  
                         <title>mirlo</title>
                         <svg xmlns="http://www.w3.org/2000/svg" width="101" height="34" viewBox="0 0 119 40">

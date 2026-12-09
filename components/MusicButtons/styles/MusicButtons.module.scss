@@ -100,6 +100,19 @@
     gap: 4px;
 }
 
+.mirloLink {
+    gap: 28px;
+
+    .buttonImage svg {
+        display: inline-block;
+        height: auto;
+        margin: 8px 0 0 0;
+        max-height: none;
+        max-width: none;
+        width: 47px;
+    }
+}
+
 .pandoraLogo {
     gap: 0;
 
